@@ -4,7 +4,7 @@
       "key": "lovedan",
       "name": "爱旦影视·全",
       "type": 1,
-      "api": "http://lovedan.net/api.php/provide/vod",
+      "api": "https://www.lovedan.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -22,7 +22,7 @@
       "key": "hongniu",
       "name": "红牛资源·全",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -31,7 +31,7 @@
       "key": "feifan",
       "name": "非凡影视·全",
       "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -46,10 +46,46 @@
       "changeable": 1
     },
     {
-      "key": "hhzy",
-      "name": "豪华资源·全",
+      "key": "tiantang",
+      "name": "天堂资源·全",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "wujin",
+      "name": "无尽资源·全",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "tianya",
+      "name": "天涯资源·全",
+      "type": 1,
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "liangzi",
+      "name": "量子资源·全",
+      "type": 1,
+      "api": "http://lzizy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "hg",
+      "name": "HG资源·全",
+      "type": 1,
+      "api": "https://hong.hgyx.vip/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -58,14 +94,14 @@
   "lives": [
     {
       "name": "直播·广东广电",
-      "url": "https://cdn.jsdelivr.net/gh/Charon-1978/tvbox-config@v2026.11.22.4/live-gd.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/Charon-1978/tvbox-config@v2026.12.15.1/live-gd.m3u",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
       "timeZone": "Asia/Shanghai",
       "boot": false
     },
     {
       "name": "直播·精简",
-      "url": "https://cdn.jsdelivr.net/gh/Charon-1978/tvbox-config@v2026.11.22.4/live-lite.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/Charon-1978/tvbox-config@v2026.12.15.1/live-lite.m3u",
       "ua": "Mozilla/5.0",
       "timeZone": "Asia/Shanghai",
       "boot": false
